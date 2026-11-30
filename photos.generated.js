@@ -484,6 +484,10 @@ window.DISSEMINATION_DATA = [
       {
         "label": "Paper",
         "url": "https://doi.org/10.1109/smc58881.2025.11343112"
+      },
+      {
+        "label": "Video",
+        "url": "https://youtu.be/Vk4SlB3aElk"
       }
     ],
     "order": 4
@@ -510,6 +514,10 @@ window.DISSEMINATION_DATA = [
       {
         "label": "Paper",
         "url": "https://doi.org/10.1007/978-3-032-20287-1_46"
+      },
+      {
+        "label": "Video",
+        "url": "https://youtu.be/Oe0J_Cnnghs"
       }
     ],
     "order": 5

@@ -20,6 +20,10 @@
     {
       "label": "Paper",
       "url": "https://doi.org/10.1109/smc58881.2025.11343112"
+    },
+    {
+      "label": "Video",
+      "url": "https://youtu.be/Vk4SlB3aElk"
     }
   ],
   "order": 4

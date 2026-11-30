@@ -20,6 +20,10 @@
     {
       "label": "Paper",
       "url": "https://doi.org/10.1007/978-3-032-20287-1_46"
+    },
+    {
+      "label": "Video",
+      "url": "https://youtu.be/Oe0J_Cnnghs"
     }
   ],
   "order": 5

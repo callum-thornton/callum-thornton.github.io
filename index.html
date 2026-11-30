@@ -1307,8 +1307,9 @@
                     const label = escapeHtml(document.label);
                     const isPoster = /poster/i.test(document.label);
                     const isThesis = /thesis/i.test(document.label);
-                    const icon = isPoster ? 'image' : isThesis ? 'graduation-cap' : 'file-text';
-                    const color = isPoster ? 'text-sky-500' : isThesis ? 'text-purple-500' : 'text-emerald-500';
+                    const isVideo = /video/i.test(document.label);
+                    const icon = isPoster ? 'image' : isThesis ? 'graduation-cap' : isVideo ? 'video' : 'file-text';
+                    const color = isPoster ? 'text-sky-500' : isThesis || isVideo ? 'text-purple-500' : 'text-emerald-500';
                     return `<a href="${escapeHtml(document.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-md bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-medium text-slate-700 dark:text-slate-300 transition">
                                 <i data-lucide="${icon}" class="w-3.5 h-3.5 ${color}"></i>
                                 <span>${label}</span>
